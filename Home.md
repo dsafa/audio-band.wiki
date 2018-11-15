@@ -5,4 +5,4 @@ Welcome to the audio-band wiki!
 - This occurs if you've moved the toolbar, then lock the task bar. Restarting explorer should get rid of the margin
 
 **Q.** *Is there a description for all the settings?*
-- !Link here
+- [See this page](https://github.com/dsafa/audio-band/wiki/Audio-Band-settings)
