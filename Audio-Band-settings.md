@@ -31,3 +31,6 @@ Use an html color code in the format #RRGGBB
 - Showing the album name in bold : `{*album}`
 - Showing the song progress in gray : `{time:#A9A9A9} : {length:#A9A9A9}`
 - Using style and color : `{*artist:#a9a9a9}`
+
+## Album Art Popup
+- Margin: The gap between the popup and the taskbar
